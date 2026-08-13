@@ -1,0 +1,39 @@
+header {
+    background-color: #f37323;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    height: 130px;
+    line-height: 1.2;
+}
+
+#logoLoja {
+    width: 100px;
+}
+
+main {
+    display: flex;
+}
+
+nav {
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px;
+    background-color: rgba(212, 212, 212, 0.938);
+    min-height: 100vh;    
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    padding: 10px 0;
+    text-align: center;
+}
+
+nav a:hover {
+    color: #f37323;
+}
